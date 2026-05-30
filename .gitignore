@@ -1,0 +1,27 @@
+# Data (copyright)
+*.csv
+!evaluate.csv
+*.pdf
+Data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Model weights
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+lora_*/
+
+# OS
+.DS_Store
+Thumbs.db

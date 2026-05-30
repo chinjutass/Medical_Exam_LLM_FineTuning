@@ -1,0 +1,16 @@
+unsloth
+vllm
+trl==0.15.2
+transformers @ git+https://github.com/huggingface/transformers@v4.49.0-Gemma-3
+datasets
+evaluate
+bert_score
+rouge_score
+nltk
+sentencepiece
+protobuf
+huggingface_hub
+hf_transfer
+bitsandbytes
+accelerate
+peft
